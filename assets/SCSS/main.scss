@@ -1,0 +1,42 @@
+@use "base/typo";
+@use "components/mixins";
+@use "components/placeholders";
+@use "components/variables";
+@use "layout/grid";
+
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  & header {
+    height: auto;
+    width: 100%;
+    & .header__nav {
+      height: auto;
+      width: 100%;
+      & .nav__ul {
+        height: auto;
+        width: 100%;
+      }
+    }
+  }
+  @include mixins.breakpoint(medium) {
+    background-color: red;
+    .nav__ul {
+      display: flex;
+      flex-flow: column nowrap;
+      align-items: flex-start;
+      justify-content: space-evenly;
+    }
+  }
+  @include mixins.breakpoint(large) {
+    background-color: #888;
+    .nav__ul {
+      display: flex;
+      flex-flow: row nowrap;
+      align-items: flex-start;
+      justify-content: space-evenly;
+    }
+  }
+}
