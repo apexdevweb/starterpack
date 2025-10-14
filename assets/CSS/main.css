@@ -1,25 +1,58 @@
+body header, body header .navbar, body header .navbar__container, body header .navbar__item {
+  height: auto;
+  width: 100%;
+}
+
+body header .navbar .mobile__container {
+  margin: 0;
+  padding: 0;
+}
+
+body header .navbar .mobile__container {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
 body {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-body header {
-  height: auto;
-  width: 100%;
-}
-body header .header__nav {
-  height: auto;
-  width: 100%;
-}
-body header .header__nav .nav__ul {
-  height: auto;
-  width: 100%;
+body header .navbar .mobile__container {
+  position: absolute;
+  padding: 0;
+  top: 2px;
+  right: 0;
+  height: 40px;
+  width: 15vw;
+  background-color: cornflowerblue;
 }
 @media (min-width: 600px) {
-  body {
-    background-color: red;
+  body header .navbar .mobile__container {
+    display: none;
   }
-  body .nav__ul {
+}
+@media (min-width: 1200px) {
+  body header .navbar .mobile__container {
+    display: none;
+  }
+}
+body header .navbar .mobile__container .mobile__barre {
+  height: 5px;
+  width: 10vw;
+  background-color: #000;
+}
+body header .navbar .mobile__container:hover {
+  cursor: pointer;
+}
+body header .navbar__container {
+  visibility: hidden;
+}
+@media (min-width: 600px) {
+  body header .navbar__container {
+    background-color: red;
     display: flex;
     flex-flow: column nowrap;
     align-items: flex-start;
@@ -27,15 +60,24 @@ body header .header__nav .nav__ul {
   }
 }
 @media (min-width: 1200px) {
-  body {
+  body header .navbar__container {
     background-color: #888;
-  }
-  body .nav__ul {
     display: flex;
     flex-flow: row nowrap;
     align-items: flex-start;
     justify-content: space-evenly;
   }
+}
+body header .navbar__container.view {
+  visibility: visible;
+}
+body header .navbar__item {
+  font-size: 1.2rem;
+  list-style-type: none;
+  text-align: center;
+}
+body header .navbar__item a {
+  text-decoration: none;
 }
 
 /*# sourceMappingURL=main.css.map */

@@ -2,31 +2,77 @@
 <html lang="fr">
 
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="assets/CSS/main.css">
-    <link rel="import" href="import/dependence.html">
-    <title>Starter-Pack</title>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/CSS/main.css">
+  <title>Starter-Pack</title>
 </head>
 
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li></li>
-                <li></li>
-                <li></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-
-    </main>
-    <footer>
-
-    </footer>
-    <script src="" defer></script>
+  <header>
+    <h1>Starter pack</h1>
+    <nav class="navbar">
+      <div class="mobile__container">
+        <div class="mobile__barre"></div>
+        <div class="mobile__barre"></div>
+        <div class="mobile__barre"></div>
+      </div>
+      <ul class="navbar__container">
+        <li class="navbar__item"><a href="#about">About</a></li>
+        <li class="navbar__item"><a href="#galerie">Image</a></li>
+        <li class="navbar__item"><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="about">
+      <article>
+        <hgroup>
+          <h2>Lorem.</h2>
+          <h3>Lorem, ipsum.</h3>
+        </hgroup>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consectetur nihil sapiente inventore quibusdam
+          ipsum delectus tenetur nostrum eius atque, cum molestiae alias quos optio repudiandae?</p>
+        <figure>
+          <img src="" alt="myImg">
+          <figcaption>Lorem ipsum dolor sit.</figcaption>
+        </figure>
+      </article>
+    </section>
+    <section id="galerie">
+      <div class="image__container">
+        <img src="" alt="img" class="image__container__item">
+        <img src="" alt="img" class="image__container__item">
+        <img src="" alt="img" class="image__container__item">
+        <img src="" alt="img" class="image__container__item">
+        <img src="" alt="img" class="image__container__item">
+        <img src="" alt="img" class="image__container__item">
+        <img src="" alt="img" class="image__container__item">
+        <img src="" alt="img" class="image__container__item">
+      </div>
+    </section>
+    <section id="contact">
+      <form method="post">
+        <input type="text" placeholder="Nom" maxlength="25" required>
+        <input type="text" placeholder="Prenom" maxlength="25" required>
+        <input type="email" placeholder="E-mail" required>
+        <input type="tel" placeholder="tel" maxlength="20">
+        <textarea cols="30" rows="10" placeholder="Message" required></textarea>
+        <input type="submit" value="envoyer">
+      </form>
+      <aside>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d80598.46456881132!2d4.293016672354125!3d50.85520206078587!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c3a4ed73c76867%3A0xc18b3a66787302a7!2sBruxelles!5e0!3m2!1sfr!2sbe!4v1760414315019!5m2!1sfr!2sbe"
+          width="400" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </aside>
+    </section>
+  </main>
+  <footer>
+    <small>©by Script'enjoyer</small>
+  </footer>
+  <script src="assets/js/mobile_menu.js"></script>
 </body>
 
 </html>

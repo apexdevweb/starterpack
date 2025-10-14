@@ -1,0 +1,14 @@
+%globale-size {
+  height: auto;
+  width: 100%;
+}
+%reset-marg-pad {
+  margin: 0;
+  padding: 0;
+}
+%displayed-column-center {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  justify-content: space-evenly;
+}
